@@ -17,7 +17,7 @@
 
 ## About Me
 
-- Building production-grade software at `MadMobileLK`.
+- Learning and improving in full-stack development.
 - Expanding expertise in cloud architecture with `AWS`.
 - Focused on clean engineering practices and software quality.
 - Interested in coding, math, physics, and photography.
